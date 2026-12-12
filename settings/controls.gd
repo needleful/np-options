@@ -28,7 +28,7 @@ func init_bindable(actions: Array[StringName]):
 
 func set_prompts(value):
 	button_prompts = value
-	prompts_changed.emit(value)
+	InputManagement.set_prompt_mode(button_prompts)
 
 func _reset():
 	print_debug('Rebiding controls')

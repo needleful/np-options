@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://blpgi1wrphyit" path="res://addons/np-options/scripts/control_binding_widget.gd" id="1_ldnnr"]
 [ext_resource type="PackedScene" uid="uid://dnfwlsqgy03al" path="res://addons/np-input/input_prompt.tscn" id="2_j7a2l"]
 
-[node name="ControlBindingWidget" type="HBoxContainer"]
+[node name="ControlBindingWidget" type="HBoxContainer" groups=["input_prompt"]]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0

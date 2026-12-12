@@ -12,7 +12,6 @@ func _ready():
 		c.focus_neighbor_left = c.get_path()
 		c.focus_neighbor_right = c.get_path()
 	$set.pressed.connect(_rebind_start)
-	add_to_group('input_prompt')
 
 func _rebind_start():
 	prompted.emit(option_name)
